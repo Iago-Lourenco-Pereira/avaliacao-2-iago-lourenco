@@ -8,18 +8,28 @@ const imagem = document.querySelector("#imagem-modo");
 function alterarModo(modo) {
   let texto; // Variável para armazenar o texto da mensagem
   let botaoSelecionado; // Variável para armazenar o botão selecionado
+  let imagem;
+  
+  
+  botaoDesenvolvimento.classList.remove("ativo");
+  botaoProducao.classList.remove("ativo");
 
   if (modo === "desenvolvimento") {
     texto =
       "Desenvolvimento: experimente e teste alterações antes de publicar.";
+    imagem = "img/desenvolvimento.svg.";
     botaoSelecionado = botaoDesenvolvimento;
+
   } else {
     texto = "Produção: disponibilize a versão aprovada para os usuários.";
+    imagem= "img/producao.svg.";
     botaoSelecionado = botaoProducao;
-  }
 
-  mensagem.textContent += " " + texto;
+  }
   botaoSelecionado.classList.add("ativo");
+  mensagem.textContent =  texto;
+  imagem.src = imagem;
+
 
   // A COMPLETAR: atualizar a imagem e seu texto alternativo conforme o modo.
   // Arquivos disponíveis: img/desenvolvimento.svg e img/producao.svg.
