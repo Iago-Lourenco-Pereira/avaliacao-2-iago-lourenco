@@ -9,7 +9,7 @@ function alterarModo(modo) {
   let texto; // Variável para armazenar o texto da mensagem
   let botaoSelecionado; // Variável para armazenar o botão selecionado
   let imagem;
-  
+  let textoAlternativo;
   
   botaoDesenvolvimento.classList.remove("ativo");
   botaoProducao.classList.remove("ativo");
@@ -18,17 +18,20 @@ function alterarModo(modo) {
     texto =
       "Desenvolvimento: experimente e teste alterações antes de publicar.";
     imagem = "img/desenvolvimento.svg.";
+     textoAlternativo ="Ilustração de uma estação de desenvolvimento com editor de código.";
     botaoSelecionado = botaoDesenvolvimento;
 
   } else {
     texto = "Produção: disponibilize a versão aprovada para os usuários.";
     imagem= "img/producao.svg.";
+    textoAlternativo ="Ilustração de um ambiente de produção para os usuários.";
     botaoSelecionado = botaoProducao;
 
   }
   botaoSelecionado.classList.add("ativo");
   mensagem.textContent =  texto;
-  imagem.src = imagem;
+   imagem.src = imagem;
+  imagem.alt = textoAlternativo;
 
 
   // A COMPLETAR: atualizar a imagem e seu texto alternativo conforme o modo.
