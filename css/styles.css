@@ -129,7 +129,7 @@ textarea:focus-visible {
 }
 .cartao {
   width: 280px;
-  min-width: 0px;
+  min-width: 240px;
   max-width: none;
   flex-shrink: 0;
   padding: 20px;
